@@ -1,0 +1,24 @@
+$fleurs: "#oscar::before",
+    "#oscar::after",
+    ".site-footer ul::after",
+    ".story h2::after",
+    ".story__article::after",
+    "#studio h2::before",
+    "#studio h2::after"
+;
+
+@each $fleur in $fleurs {
+    #{$fleur} {
+        animation: tourner-fleur 15s linear infinite;
+    }
+}
+
+@keyframes tourner-fleur {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

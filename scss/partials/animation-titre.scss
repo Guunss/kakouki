@@ -1,0 +1,17 @@
+@keyframes titre-show {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.anime {
+    opacity: 0;
+}
+
+.visible {
+    animation: titre-show 2s ease-in-out both;
+}

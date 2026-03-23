@@ -1,0 +1,12 @@
+.story {
+    #place {
+        background-image: url(../images/bg_lieu.png);
+        position: relative;
+
+        #nuage_lieu {
+            position: absolute;
+            right: 0%;
+            top: 5%;
+        }
+    }
+}

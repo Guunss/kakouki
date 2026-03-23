@@ -1,0 +1,50 @@
+#oscar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 80%;
+    padding-top: 200px;
+    margin-left: auto;
+    margin-right: auto;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+    }
+
+    h3 {
+        background-image: url(../images/nuage_rouge_oscar.png);
+        text-align: left;
+        background-size: 90%;
+
+        @media (max-width: 768px) {
+            font-size: 1em;
+        }
+    }
+
+    img {
+        height: 100%;
+    }
+
+    &:after {
+        content: url("../../../foce/assets/images/orchid.png");
+        position: absolute;
+        right: -4em;
+        bottom: 20em;
+    }
+
+    &:before {
+        content: url("../../../foce/assets/images/Sunflower.png");
+        position: absolute;
+        left: 4em;
+        top: 0em;
+    }
+
+}
+
+.site-footer::before {
+    content: none;
+}
+
+.site-footer::after {
+    content: none;
+}

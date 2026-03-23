@@ -1,0 +1,160 @@
+.enteteSite {
+    height: 80px;
+    background-color: #FFD5A2;
+    display: relative;
+
+    .title-container {
+        display: flex;
+        align-items: center;
+        height: 100%;
+    }
+
+    .titre-site {
+        text-decoration: none;
+        font-family: "Quicksand";
+        font-size: 21px;
+        margin: auto;
+    }
+
+    #burger-menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 20px;
+        position: absolute;
+        right: 20px;
+        top: 30px;
+
+        .trait {
+            border-top: solid 4px;
+            width: 20px;
+            transition: 0.5s ease;
+        }
+
+        &.menu-open {
+            .trait:first-child {
+                transform: translateY(10px) rotate(45deg);
+            }
+
+            .trait:nth-child(2) {
+                transform: translateY(-65px) rotate(-45deg);
+            }
+
+            .trait:last-child {
+                display: none;
+            }
+        }
+    }
+
+}
+
+#menu {
+    height: 0;
+    overflow: hidden;
+    position: fixed;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+    background-color: #FFF5E9;
+    transition: height 0.5s ease;
+
+    & nav ul {
+        list-style: none;
+        text-align: center;
+
+        a {
+            text-decoration: none;
+            color: black;
+            font-family: "Roboto Mono";
+            font-size: 5em;
+
+            @media (max-width: 768px) {
+                font-size: 3em;
+            }
+
+            &:hover {
+                text-shadow: 0px 0px 14px #FF5C00;
+            }
+        }
+    }
+
+    & nav p {
+        text-align: center;
+        width: 100%;
+        font-size: 1rem;
+        padding-top: 7rem;
+
+    }
+}
+
+.fleurs {
+    @media (max-width: 768px) {
+        display: none;
+    }
+
+    img {
+        position: absolute;
+        animation: tourner-fleur 15s linear infinite;
+    }
+}
+
+.orchid {
+    left: -4em;
+    top: 4em;
+    width: 10em;
+}
+
+.sunflower {
+    right: 10em;
+    top: 5em;
+}
+
+.flower {
+    left: 15em;
+    top: 25em;
+    width: 4em;
+}
+
+.random-flower {
+    right: -2em;
+    top: 20em;
+    width: 4em;
+}
+
+.hibiscus {
+    right: -20em;
+    bottom: -15em;
+    width: 40em;
+}
+
+.chats {
+    @media (max-width: 768px) {
+        display: none;
+    }
+
+    img {
+        position: absolute;
+        animation: flotter-chat 2s linear infinite;
+    }
+}
+
+.cat-blue {
+    left: 15em;
+    top: 8em;
+}
+
+.cat-black {
+    right: 10em;
+    top: 25em;
+}
+
+.cat-orange {
+    left: 5em;
+    bottom: 10em;
+}
+
+.menu-open {
+    height: 100% !important;
+    overflow: hidden;
+}

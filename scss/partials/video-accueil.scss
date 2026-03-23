@@ -1,0 +1,49 @@
+.banner {
+    display: grid;
+
+    video,
+    .logo {
+        grid-row: 1;
+        grid-column: 1;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: flotter-titre 5s 2s linear infinite;
+    }
+
+    img {
+        width: 100%;
+    }
+
+    video {
+        @media (max-width: 768px) {
+            display: none;
+        }
+    }
+}
+
+@keyframes flotter-titre {
+    0% {
+        transform: translate(50px, 50px);
+    }
+
+    25% {
+        transform: translate(16px, 0px);
+    }
+
+    50% {
+        transform: translate(0px, -50px);
+    }
+
+    75% {
+        transform: translate(-25px, 0px);
+    }
+
+    100% {
+        transform: translate(50px, 50px);
+    }
+
+}
